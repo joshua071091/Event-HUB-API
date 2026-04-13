@@ -191,10 +191,13 @@ Custom middleware logs:
 
 ## 📸 API Testing Screenshots
 
+Successfull Reservation:
 ![alt text](<Successfull Reservation.png>)
 
+Over Booking Failure:
 ![alt text](<Over Booking.png>)
 
+Successfull Reservation cancellation:
 ![alt text](<Reservation Cancelled.png>)
 
 ## 👨‍💻 Author
